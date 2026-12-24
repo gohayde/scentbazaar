@@ -400,6 +400,7 @@ section { padding-block: var(--section); }
 .seo-hero p:last-of-type { margin-bottom: 0; }
 .seo-hero p.hero-note { font-size: var(--fs-small); margin-top: var(--s-5); }
 main .seo-hero p a:not(.btn) { color: var(--amber-pale); }
+main .seo-hero p strong { color: var(--on-dark); }
 
 /* ── BREADCRUMB ───────────────────────────────────────────── */
 .breadcrumb-nav { padding: 82px 0 12px; font-size: var(--fs-small); }
