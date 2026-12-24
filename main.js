@@ -83,6 +83,28 @@
     track.parentElement.appendChild(copy);
   });
 
+  /* ── WhatsApp clicks: counted in the dashboard ───────────── */
+  // Sent in the background, so a failed count never stops WhatsApp opening.
+  function countWhatsApp(button, place) {
+    fetch('/api/whatsapp-click', {
+      method: 'POST',
+      keepalive: true,
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ button: button, place: place,
+        page: location.pathname.replace(/(\/index)?\.html$/, '').replace(/\/$/, '') || '/' })
+    }).catch(function () {});
+  }
+  function onWhatsAppLink(e) {
+    var link = e.target.closest && e.target.closest('a[href*="wa.me/"]');
+    // A click event is the main button or a key press. An auxclick with button 1 is the middle button.
+    if (!link || (e.type === 'auxclick' && e.button !== 1)) return;
+    var place = link.classList.contains('wa-float') ? 'floating'
+      : link.closest('#header') ? 'header' : link.closest('footer') ? 'footer' : 'page';
+    countWhatsApp(link.textContent.trim().replace(/\s+/g, ' ') || link.getAttribute('aria-label') || '', place);
+  }
+  document.addEventListener('click', onWhatsAppLink);
+  document.addEventListener('auxclick', onWhatsAppLink);
+
   /* ── Contact form: saves the enquiry to the dashboard and opens
         WhatsApp with it filled in.
         Without JavaScript the form still sends the message field
@@ -106,6 +128,7 @@
         body: JSON.stringify({ name: field('name'), email: field('email'), phone: field('phone'),
           subject: field('subject'), message: field('text') })
       }).catch(function () {});
+      countWhatsApp('Contact form', 'form');
       var win = window.open(url, '_blank');
       if (win) {
         win.opener = null;
