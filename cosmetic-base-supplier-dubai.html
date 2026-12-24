@@ -1,16 +1,7 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-B3WP9WJW4L"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-B3WP9WJW4L');
-    </script>
     <meta charset="UTF-8">
     <link rel="sitemap" type="application/xml" href="/sitemap.xml">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
@@ -43,10 +34,14 @@
     
     
     
-    <link rel="stylesheet" href="/fonts.css">
-    <link rel="preload" as="image" href="https://cdn.scentbazaar.co/cosmetic-bases.webp" fetchpriority="high">
 
 
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/Gloock-latin.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/NunitoSans-latin.woff2" crossorigin>
+    <link rel="preload" as="image" href="/images/69b4fd49bfc81f544609b8fe-800.webp" media="(max-width: 768px)" fetchpriority="high">
+    <link rel="preload" as="image" href="/images/69b4fd49bfc81f544609b8fe-1440.webp" media="(min-width: 769px)" fetchpriority="high">
+    <link rel="stylesheet" href="/fonts.css?v=20261224">
+    <link rel="stylesheet" href="/styles.css?v=20261224">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -192,53 +187,41 @@
     }
     </script>
 
-  <link rel="stylesheet" href="/styles.css">
-  <style>
-image-set(url('https://cdn.scentbazaar.co/cosmetic-bases.webp') type('image/webp'), url('https://cdn.scentbazaar.co/69b4fd49bfc81f544609b8fe.webp') type('image/webp')) center/cover no-repeat;
-  </style>
 </head>
 
 <body>
-    
-    <!-- SCROLL PROGRESS BAR -->
-    <div id="scroll-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+    <a href="#main" class="skip-to-content">Skip to main content</a>
+    <div id="scroll-progress" aria-hidden="true"></div>
 
     <!-- ANNOUNCEMENT BAR -->
-    <div class="announce-bar" role="banner" aria-label="Site announcement">
-        <div class="announce-track" id="announceTrack">
-            <span>2,000+ Fragrance Oils</span>
-            <span class="announce-dot">&middot;</span>
-            <span>100ml MOQ</span>
-            <span class="announce-dot">&middot;</span>
-            <span>Ships to 50+ Countries</span>
-            <span class="announce-dot">&middot;</span>
-            <span>Deira Showroom Open Daily</span>
-            <span class="announce-dot">&middot;</span>
-            <span>Free Samples up to 12 Oils</span>
-            <span class="announce-dot">&middot;</span>
-            <span>Private Label in 3&ndash;11 Weeks</span>
-            <span class="announce-dot">&middot;</span>
+    <div class="announce-bar" role="region" aria-label="Site announcement">
+        <div class="announce-track">
+            <span>2,000+ Fragrance Oils</span><span class="announce-dot" aria-hidden="true">&middot;</span>
+            <span>100ml MOQ</span><span class="announce-dot" aria-hidden="true">&middot;</span>
+            <span>Ships to 50+ Countries</span><span class="announce-dot" aria-hidden="true">&middot;</span>
+            <span>Deira Showroom Open Daily</span><span class="announce-dot" aria-hidden="true">&middot;</span>
+            <span>Free Samples up to 12 Oils</span><span class="announce-dot" aria-hidden="true">&middot;</span>
+            <span>Private Label in 3&ndash;11 Weeks</span><span class="announce-dot" aria-hidden="true">&middot;</span>
         </div>
     </div>
 
-    <!-- HEADER --><!-- HEADER -->
+    <!-- HEADER -->
     <header class="header" id="header">
-        <div class="container header-inner">
-            <a href="/" class="logo" style="display:flex;align-items:center;">
-                <img src="https://cdn.scentbazaar.co/logo.webp"
-                    alt="Scent Bazaar logo"
-                    style="height:45px;width:auto;border-radius:6px;transition: transform 0.3s ease;" loading="eager" fetchpriority="high" width="168" height="45">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <img src="/images/logo-160.webp" alt="Scent Bazaar home" width="70" height="44">
             </a>
-            <nav class="nav" id="nav">
+            <nav class="nav" id="nav" aria-label="Main">
                 <a href="/">Home</a>
                 <div class="dropdown">
                     <a href="/#products">Products</a>
+                    <button class="dropdown-toggle" type="button" aria-expanded="false" aria-label="Show products"></button>
                     <div class="dropdown-content">
-                        <a href="/wholesale-perfume-oil-dubai">French & Arabic Oils</a>
+                        <a href="/wholesale-perfume-oil-dubai">French &amp; Arabic Oils</a>
                         <a href="/bulk-fragrance-oil-uae">Bulk Industrial Oils</a>
                         <a href="/perfumers-alcohol-supplier-dubai">Perfumers Alcohol</a>
-                        <a href="/perfume-bottle-supplier-dubai">Bottles & Packaging</a>
-                        <a href="/perfume-caps-spray-pumps">Caps & Spray Pumps</a>
+                        <a href="/perfume-bottle-supplier-dubai">Bottles &amp; Packaging</a>
+                        <a href="/perfume-caps-spray-pumps">Caps &amp; Spray Pumps</a>
                         <a href="/bakhoor-supplier-dubai">Premium Bakhoor</a>
                         <a href="/candle-fragrance-oil-supplier-dubai">Candle Fragrance Oils</a>
                         <a href="/diffuser-base-supplier-dubai">Reed Diffuser Bases</a>
@@ -248,12 +231,13 @@ image-set(url('https://cdn.scentbazaar.co/cosmetic-bases.webp') type('image/webp
                 </div>
                 <div class="dropdown">
                     <a href="/#services">Services</a>
+                    <button class="dropdown-toggle" type="button" aria-expanded="false" aria-label="Show services"></button>
                     <div class="dropdown-content">
                         <a href="/wholesale-perfume-oil-dubai">Wholesale Distribution</a>
                         <a href="/private-label-perfume-dubai">Private Label Filling</a>
                         <a href="/custom-perfume-blending-dubai">Custom Blending</a>
-                        <a href="/perfume-filling-service-dubai">Contract Filling & Crimping</a>
-                        <a href="/fragrance-oil-supplier-dubai">Global Export & Logistics</a>
+                        <a href="/perfume-filling-service-dubai">Contract Filling &amp; Crimping</a>
+                        <a href="/fragrance-oil-supplier-dubai">Global Export &amp; Logistics</a>
                         <a href="/perfume-oil-supplier-dubai">Perfume Oil Supplier Dubai</a>
                     </div>
                 </div>
@@ -261,13 +245,11 @@ image-set(url('https://cdn.scentbazaar.co/cosmetic-bases.webp') type('image/webp
                 <a href="/perfume-store-deira">Visit Store</a>
                 <a href="/contact">Contact</a>
             </nav>
-            <a href="https://wa.me/971547727106?text=Hi%20Scent%20Bazaar" class="btn btn-primary header-cta"
-                target="_blank" rel="noopener noreferrer">Contact</a>
-            <div class="hamburger" id="hamburger" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('show');this.setAttribute('aria-expanded',o)" aria-label="Toggle navigation menu" aria-expanded="false" role="button">
-                <span></span><span></span><span></span>
-            </div>
+            <a href="https://wa.me/971547727106?text=Hi%20Scent%20Bazaar%2C%20I%27d%20like%20to%20make%20a%20wholesale%20inquiry" class="btn btn-primary header-cta" target="_blank" rel="noopener noreferrer">Get a Quote</a>
+            <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
         </div>
     </header>
+
     <nav class="breadcrumb-nav" aria-label="Breadcrumb">
         <div class="container">
             <ol>
@@ -277,10 +259,10 @@ image-set(url('https://cdn.scentbazaar.co/cosmetic-bases.webp') type('image/webp
         </div>
     </nav>
 
-    <main>
+    <main id="main">
 
     <!-- SEO HERO -->
-    <section class="seo-hero seo-hero-v2" style="background-image:url('https://cdn.scentbazaar.co/69b4fd49bfc81f544609b8fe.webp')">
+    <section class="seo-hero" style="--hero-img:url('/images/69b4fd49bfc81f544609b8fe-1440.webp');--hero-img-sm:url('/images/69b4fd49bfc81f544609b8fe-800.webp')">
         <div class="container">
             <div class="seo-hero-content">
                 <span class="tag">Unscented Technical Manufacturing Bases</span>
@@ -288,7 +270,7 @@ image-set(url('https://cdn.scentbazaar.co/cosmetic-bases.webp') type('image/webp
                 <p>Expand your product line beyond spray perfumes. Scent Bazaar supplies premium, unscented cosmetic
                     bases tailored perfectly for fragrance integration. We provide bulk lotion, soap, and shower gel
                     bases to manufacturers across the UAE and globally.</p>
-                <div style="margin-top: 30px;">
+                <div class="actions">
                     <a href="https://wa.me/971547727106?text=I%20am%20looking%20for%20unscented%20cosmetic%20bases"
                         class="btn btn-primary" target="_blank" rel="noopener noreferrer">Request Bulk Base Pricing</a>
                 </div>
@@ -303,8 +285,7 @@ image-set(url('https://cdn.scentbazaar.co/cosmetic-bases.webp') type('image/webp
                 <div>
                     <span class="tag">Expand Your Brand Arsenal</span>
                     <h2>Premium Unscented Cosmetic Bases</h2>
-                    <p>While Scent Bazaar is primarily a <a href="/wholesale-perfume-oil-dubai"
-                            style="text-decoration: underline;">wholesale perfume oil supplier</a>, we service hundreds
+                    <p>While Scent Bazaar is primarily a <a href="/wholesale-perfume-oil-dubai">wholesale perfume oil supplier</a>, we service hundreds
                         of cosmetic brands that require reliable carrier mediums. Creating a cosmetic line from scratch
                         (formulating lotions, testing pH levels, monitoring stability) is highly complex and
                         time-consuming.</p>
@@ -315,12 +296,12 @@ image-set(url('https://cdn.scentbazaar.co/cosmetic-bases.webp') type('image/webp
                     <p>By purchasing these bases in bulk from our Dubai facility, you can quickly launch ancillary
                         products like scented body lotions, luxurious shower gels, and hand creams under your own
                         private label brand, simply by mixing in your signature scent.</p>
-                    <a href="/bulk-fragrance-oil-uae" class="btn btn-outline" style="margin-top: 15px;">Shop
+                    <a href="/bulk-fragrance-oil-uae" class="btn btn-outline">Shop
                         Cosmetic Fragrance Oils</a>
                 </div>
                 <div>
-                    <img src="https://cdn.scentbazaar.co/69b4fd49bfc81f544609b8fe.webp"
-                        alt="Cosmetic bases and unscented lotions supplier Dubai" loading="lazy" width="600" height="600">
+                    <img src="/images/69b4fd49bfc81f544609b8fe-480.webp" srcset="/images/69b4fd49bfc81f544609b8fe-480.webp 480w, /images/69b4fd49bfc81f544609b8fe-800.webp 800w" sizes="(min-width: 1240px) 560px, (min-width: 900px) 45vw, 92vw" width="800" height="800" loading="lazy" decoding="async"
+                        alt="Cosmetic bases and unscented lotions supplier Dubai">
                 </div>
             </div>
         </div>
@@ -338,8 +319,7 @@ image-set(url('https://cdn.scentbazaar.co/cosmetic-bases.webp') type('image/webp
                         environments (a critical factor for Middle East and African exports). Our supply includes:</p>
                     <ul>
                         <li><strong>Premium Body Lotion Base:</strong> A fast-absorbing, deeply hydrating emulsion that
-                            holds intense <a href="/fragrance-oil-supplier-dubai"
-                                style="text-decoration: underline; font-weight: 500;">fragrance oils</a> beautifully
+                            holds intense <a href="/fragrance-oil-supplier-dubai">fragrance oils</a> beautifully
                             without leaving a greasy residue on the skin.</li>
                         <li><strong>Melt & Pour Soap Bases:</strong> High-glycerin transparent and opaque soap blocks,
                             ideal for artisan soap makers and industrial cosmetic lines.</li>
@@ -351,8 +331,8 @@ image-set(url('https://cdn.scentbazaar.co/cosmetic-bases.webp') type('image/webp
                     </ul>
                 </div>
                 <div>
-                    <img src="https://cdn.scentbazaar.co/69b4fd4aeba4874aba3db424.webp"
-                        alt="Bulk cosmetic supply uae" loading="lazy" width="600" height="600">
+                    <img src="/images/69b4fd4aeba4874aba3db424-480.webp" srcset="/images/69b4fd4aeba4874aba3db424-480.webp 480w, /images/69b4fd4aeba4874aba3db424-800.webp 800w" sizes="(min-width: 1240px) 560px, (min-width: 900px) 45vw, 92vw" width="800" height="800" loading="lazy" decoding="async"
+                        alt="Bulk cosmetic supply uae">
                 </div>
             </div>
         </div>
@@ -360,21 +340,20 @@ image-set(url('https://cdn.scentbazaar.co/cosmetic-bases.webp') type('image/webp
 
     <!-- CONTENT SECTION 3 -->
     <section class="section-white">
-        <div class="container" style="max-width: 900px; text-align: center;">
+        <div class="container container-center">
             <span class="tag">B2B Cosmetic Fulfillment</span>
             <h2>Integrated Private Label Manufacturing</h2>
             <p>Scent Bazaar's unique advantage is vertical integration. You do not need a separate chemical supplier for
                 your bases and a different supplier for your fragrances. We provide both under one roof in Deira, Dubai.
             </p>
-            <p>If you are utilizing our <a href="/private-label-perfume-dubai"
-                    style="text-decoration: underline;">private label perfume services</a>, we can simultaneously launch
+            <p>If you are utilizing our <a href="/private-label-perfume-dubai">private label perfume services</a>, we can simultaneously launch
                 a matching body lotion and shower gel alongside your Eau de Parfum. We handle the entire process: mixing
                 the exact percentage of fragrance into the cosmetic base, pumping it into custom bottles via our
-                automated <a href="/perfume-filling-service-dubai" style="text-decoration: underline;">filling
+                automated <a href="/perfume-filling-service-dubai">filling
                     machines</a>, and branding it with your label.</p>
             <p>From 5kg jerry cans for small boutique brands to massive 200kg drums for international hotel amenities,
                 we have the capacity and the logistics network to scale with your cosmetic brand effortlessly.</p>
-            <div style="margin-top: 40px;">
+            <div class="actions">
                 <a href="/perfume-store-deira" class="btn btn-primary">Meet Our Formulation Experts</a>
             </div>
         </div>
@@ -384,16 +363,16 @@ image-set(url('https://cdn.scentbazaar.co/cosmetic-bases.webp') type('image/webp
     <section class="section-bg" id="faq">
         <div class="container">
             <div class="faq-header">
-                <div class="faq-header-left">
+                <div>
                     <span class="tag">Base Formulations</span>
-                    <h2>Frequently Asked<br>Questions</h2>
+                    <h2>Frequently Asked Questions</h2>
                     <p>Everything you need to know before placing an order or visiting our Deira showroom.</p>
                 </div>
-                <div class="faq-header-right">
-                    <a href="https://wa.me/971547727106?text=Hi%20Scent%20Bazaar%2C%20I%20have%20a%20question" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Ask Us Directly <span class="btn-icon">↗</span></a>
+                <div>
+                    <a href="https://wa.me/971547727106?text=Hi%20Scent%20Bazaar%2C%20I%20have%20a%20question" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Ask Us Directly <span class="btn-icon" aria-hidden="true"></span></a>
                 </div>
             </div>
-            <div class="faq-grid faq-grid-v2">
+            <div class="faq-grid">
                 <div class="faq-card">
                     <details>
                         <summary>How much fragrance oil can I add to your lotion base?</summary>
@@ -468,153 +447,72 @@ image-set(url('https://cdn.scentbazaar.co/cosmetic-bases.webp') type('image/webp
 
     <!-- FOOTER -->
     <footer class="footer">
-        <div class="container footer-grid">
-            <div class="footer-brand">
-                <img loading="lazy" decoding="async" src="https://cdn.scentbazaar.co/logo.webp"
-                    alt="Scent Bazaar logo" style="height:50px;width:auto;margin-bottom:20px;border-radius:8px;" width="186" height="50">
-                <p>The UAE's most trusted B2B fragrance ecosystem. From raw perfume oils to private label manufacturing
-                    and global export, we empower scent brands to scale.</p>
-            </div>
-            <div>
-                <h3>Products</h3>
-                <ul class="footer-links">
-                    <li><a href="/wholesale-perfume-oil-dubai">French & Arabic Oils</a></li>
-                    <li><a href="/bulk-fragrance-oil-uae">Industrial Bulk Oils</a></li>
-                    <li><a href="/perfumers-alcohol-supplier-dubai">Perfumers Alcohol</a></li>
-                    <li><a href="/perfume-bottle-supplier-dubai">Bottles & Packaging</a></li>
-                    <li><a href="/bakhoor-supplier-dubai">Premium Bakhoor</a></li>
-                </ul>
-            </div>
-            <div>
-                <h3>Services</h3>
-                <ul class="footer-links">
-                    <li><a href="/private-label-perfume-dubai">Private Label Filling</a></li>
-                    <li><a href="/perfume-filling-service-dubai">Custom Blending</a></li>
-                    <li><a href="/fragrance-oil-supplier-dubai">Global Export</a></li>
-                    <li><a href="/perfume-store-deira">Retail Consultation</a></li>
-                </ul>
-            </div>
-            <div>
-                <h3>Visit Us</h3>
-                <p style="color:#888;font-size:0.95rem;margin-bottom:15px;">Scent Bazaar Wholesale Hub<br>Naif Souq,
-                    Deira<br>Dubai, United Arab Emirates</p>
-                <p style="color:#ccc;font-size:0.9rem;line-height:1.6;margin-bottom:15px;">
-                    Sat–Thu: 8:30 AM – 12:00 AM<br>
-                    Fri: 8:30 AM–12:00 PM &amp; 2:00 PM–12:00 AM
-                </p>
-                <div style="display:flex;gap:15px;margin-top:20px;">
-                    <a href="https://wa.me/971547727106" style="color:var(--accent);font-weight:600;">WhatsApp Support
-                        →</a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo"><img src="/images/logo-160.webp" alt="Scent Bazaar home" width="86" height="54" loading="lazy"></a>
+                    <p>Scent Bazaar is a Dubai-based wholesale perfume oil supplier in Souq Naif, Deira, providing premium fragrance oils, raw materials, and bulk fragrance solutions to manufacturers, retailers, and private label brands worldwide.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/scentbazaar/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" /></svg></a>
+                        <a href="https://www.tiktok.com/@scentbazaar" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" /></svg></a>
+                        <a href="https://www.facebook.com/p/Scent-Bazaar-61582093276601/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg></a>
+                        <a href="https://www.youtube.com/@scentbazaar" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z" /><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" /></svg></a>
+                        <a href="https://wa.me/971547727106" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-10.6 8.38 8.38 0 0 1 3.8.9L22 4.25z" /></svg></a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Products</h3>
+                    <ul class="footer-links">
+                        <li><a href="/wholesale-perfume-oil-dubai">French &amp; Arabic Oils</a></li>
+                        <li><a href="/bulk-fragrance-oil-uae">Bulk Industrial Oils</a></li>
+                        <li><a href="/perfumers-alcohol-supplier-dubai">Perfumers Alcohol</a></li>
+                        <li><a href="/perfume-bottle-supplier-dubai">Bottles &amp; Packaging</a></li>
+                        <li><a href="/perfume-caps-spray-pumps">Caps &amp; Spray Pumps</a></li>
+                        <li><a href="/bakhoor-supplier-dubai">Premium Bakhoor</a></li>
+                        <li><a href="/candle-fragrance-oil-supplier-dubai">Candle Fragrance Oils</a></li>
+                        <li><a href="/diffuser-base-supplier-dubai">Reed Diffuser Bases</a></li>
+                        <li><a href="/perfume-base-supplier-uae">Perfume Bases</a></li>
+                        <li><a href="/cosmetic-base-supplier-dubai">Cosmetic Bases</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="/wholesale-perfume-oil-dubai">Wholesale Distribution</a></li>
+                        <li><a href="/private-label-perfume-dubai">Private Label Filling</a></li>
+                        <li><a href="/custom-perfume-blending-dubai">Custom Blending</a></li>
+                        <li><a href="/perfume-filling-service-dubai">Contract Filling &amp; Crimping</a></li>
+                        <li><a href="/fragrance-oil-supplier-dubai">Global Export &amp; Logistics</a></li>
+                        <li><a href="/perfume-oil-supplier-dubai">Perfume Oil Supplier Dubai</a></li>
+                        <li><a href="/about-us">About Us</a></li>
+                        <li><a href="/perfume-store-deira">Visit Store</a></li>
+                    </ul>
+                </div>
+                <div class="footer-visit">
+                    <h3>Visit Us</h3>
+                    <ul>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Shop No. 47, Souq Naif, 47 St, Naif<br>Deira, Dubai, United Arab Emirates</span></li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l2.27-2.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+971547727106">+971 54 772 7106</a></li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>Saturday&ndash;Thursday: 8:30 AM &ndash; 12:00 AM<br>Friday: 8:30 AM &ndash; 12:00 PM, 2:00 PM &ndash; 12:00 AM</span></li>
+                    </ul>
+                    <a href="https://g.page/r/CTE3sGQmOfjTEAE/review" target="_blank" rel="noopener noreferrer" class="btn btn-light">Leave us a Google Review</a>
                 </div>
             </div>
-        </div>
-        <div class="footer-bottom container">
-            <div style="margin-bottom:16px;text-align:center;">
-              <a href="[REPLACE_WITH_GBP_REVIEW_URL]"
-                 target="_blank"
-                 rel="noopener noreferrer"
-                 style="display:inline-block;background:transparent;border:1px solid rgba(255,255,255,0.3);color:#fff;padding:10px 22px;border-radius:6px;font-size:0.85rem;text-decoration:none;font-weight:500;">
-                ⭐ Leave us a Google Review
-              </a>
-            </div>
-            <div style="display: flex; flex-direction: column; align-items: center; gap: 10px;">
-                <p>© 2026 Scent Bazaar. All rights reserved. | Wholesale Fragrance Solutions Dubai</p>
-                <div style="display: flex; gap: 20px; font-size: 0.85rem;">
-                    <a href="/privacy-policy" style="color:inherit;text-decoration:none;">Privacy Policy</a>
-                    <a href="/terms-of-service" style="color:inherit;text-decoration:none;">Terms of Service</a>
-                    <a href="/contact" style="color:inherit;text-decoration:none;">Contact</a>
+            <div class="footer-bottom">
+                <p>© 2026 Scent Bazaar. All rights reserved.</p>
+                <div class="footer-legal-links">
+                    <a href="/privacy-policy">Privacy Policy</a>
+                    <a href="/terms-of-service">Terms of Service</a>
+                    <a href="/contact">Contact</a>
                 </div>
             </div>
         </div>
     </footer>
 
-    <!-- STICKY WA -->
-    <a href="https://wa.me/971547727106?text=Hi%20Scent%20Bazaar,%20I'm%20interested%20in%20cosmetic%20bases"
-        class="wa-float" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24">
-            <path
-                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-        </svg>
-    </a>
-    <div class="wa-indicator">Chat with our Chemists</div>
+    <a href="https://wa.me/971547727106?text=Hi%20Scent%20Bazaar%2C%20I%27d%20like%20to%20make%20an%20inquiry" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" /></svg></a>
 
-    <script>
-        window.addEventListener('scroll', function () {
-            const header = document.getElementById('header');
-            if (window.scrollY > 50) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
-            }
-        });
-    </script>
-    <script src="/design-enhance.js" defer></script>
-    <script>
-    (function() {
-        var prog = document.getElementById('scroll-progress');
-        window.addEventListener('scroll', function() {
-            var s = document.documentElement;
-            if (prog) prog.style.width = (window.scrollY / (s.scrollHeight - s.clientHeight) * 100) + '%';
-        }, { passive: true });
-        var header = document.getElementById('header');
-        var barH = (document.querySelector('.announce-bar') || {offsetHeight:36}).offsetHeight || 36;
-        window.addEventListener('scroll', function() {
-            header.classList.toggle('scrolled', window.scrollY > barH + 40);
-        }, { passive: true });
-        var io = new IntersectionObserver(function(e) {
-            e.forEach(function(x) { if (x.isIntersecting) { x.target.classList.add('visible'); io.unobserve(x.target); } });
-        }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
-        document.querySelectorAll('.fade-up').forEach(function(el) { io.observe(el); });
-        var countIo = new IntersectionObserver(function(e) {
-            e.forEach(function(x) {
-                if (!x.isIntersecting) return;
-                var el = x.target, t = parseInt(el.dataset.target), sf = el.dataset.suffix || '', s = performance.now();
-                (function tick(n) {
-                    var p = Math.min((n-s)/1800,1), ease = 1-Math.pow(1-p,4);
-                    el.textContent = Math.floor(ease*t).toLocaleString()+sf;
-                    if(p<1) requestAnimationFrame(tick);
-                })(performance.now());
-                countIo.unobserve(el);
-            });
-        }, { threshold: 0.5 });
-        document.querySelectorAll('.count-up').forEach(function(el) { countIo.observe(el); });
-        var hamburger = document.getElementById('hamburger');
-        var nav = document.getElementById('nav');
-        if (hamburger && nav) {
-            function toggleNav() { var o = nav.classList.toggle('show'); hamburger.setAttribute('aria-expanded', o); }
-            hamburger.addEventListener('click', toggleNav);
-            hamburger.addEventListener('keydown', function(e) { if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleNav();} });
-            document.querySelectorAll('#nav a').forEach(function(a) { a.addEventListener('click', function() { nav.classList.remove('show'); hamburger.setAttribute('aria-expanded','false'); }); });
-        }
-        var track = document.getElementById('announceTrack');
-        if (track) { var c = track.cloneNode(true); c.removeAttribute('id'); track.parentElement.appendChild(c); }
-        document.querySelectorAll('.service-card,.review-card').forEach(function(card) {
-            card.addEventListener('mousemove', function(e) { var r=card.getBoundingClientRect(); card.style.setProperty('--cx',(e.clientX-r.left)+'px'); card.style.setProperty('--cy',(e.clientY-r.top)+'px'); });
-            card.addEventListener('mouseleave', function() { card.style.setProperty('--cx','-999px'); card.style.setProperty('--cy','-999px'); });
-        });
-        document.querySelectorAll('.seo-hero h1').forEach(function(h1) { var r=document.createElement('div'); r.className='hero-rule'; h1.insertAdjacentElement('afterend',r); });
-        document.querySelectorAll('.faq-card').forEach(function(c,i) { c.style.setProperty('--i',i); });
-        document.querySelectorAll('.glare-hover').forEach(function(el) {
-            el.addEventListener('mousemove', function(e) { var r=el.getBoundingClientRect(); el.style.setProperty('--gx',((e.clientX-r.left)/r.width*100)+'%'); el.style.setProperty('--gy',((e.clientY-r.top)/r.height*100)+'%'); });
-            el.addEventListener('mouseenter', function() { el.classList.add('glare-active'); });
-            el.addEventListener('mouseleave', function() { el.classList.remove('glare-active'); });
-        });
-    })();
-    </script>
-<script 
-  src="https://link.gohayde.com/js/external-tracking.js"
-  data-tracking-id="tk_8a2f3af5f9a141eaa24515664c828e74"
-  data-debug="true">
-</script>
+    <script src="/main.js?v=20261224" defer></script>
+    <script src="/gtm-init.js?v=20261224" defer></script>
 </body>
 
 </html>
-
-
-
-
-
-
-
-
-
