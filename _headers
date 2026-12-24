@@ -9,16 +9,16 @@
   Content-Security-Policy: upgrade-insecure-requests; default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; script-src 'self' https://www.googletagmanager.com https://reputationhub.site https://link.gohayde.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://cdn.scentbazaar.co https://www.google.com; frame-src https://www.google.com https://maps.google.com https://reputationhub.site; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://stats.g.doubleclick.net https://link.gohayde.com;
 
 /styles.css
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
 /main.js
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
 /gtm-init.js
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
 /fonts.css
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
