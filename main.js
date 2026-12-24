@@ -83,7 +83,8 @@
     track.parentElement.appendChild(copy);
   });
 
-  /* ── Contact form: opens WhatsApp with the enquiry filled in.
+  /* ── Contact form: saves the enquiry to the dashboard and opens
+        WhatsApp with it filled in.
         Without JavaScript the form still sends the message field
         to the same WhatsApp chat. ─────────────────────────────── */
   var form = document.getElementById('contact-form');
@@ -97,6 +98,14 @@
       lines.push('Subject: ' + field('subject'), '', field('text'));
       var url = form.action + '?text=' + encodeURIComponent(lines.join('\n'));
       var status = document.getElementById('form-status');
+      // Saved in the background, so a failed save never stops WhatsApp opening.
+      fetch('/api/enquiry', {
+        method: 'POST',
+        keepalive: true,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: field('name'), email: field('email'), phone: field('phone'),
+          subject: field('subject'), message: field('text') })
+      }).catch(function () {});
       var win = window.open(url, '_blank');
       if (win) {
         win.opener = null;
