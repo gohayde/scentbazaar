@@ -115,6 +115,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://scentbazaar.co/blog/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://scentbazaar.co/blog/top-perfume-oil-suppliers-dubai/</loc>
     <lastmod>2026-05-05</lastmod>
     <changefreq>monthly</changefreq>
