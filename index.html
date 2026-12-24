@@ -39,6 +39,7 @@
     <link rel="preload" as="font" type="font/woff2" href="/fonts/NunitoSans-latin.woff2" crossorigin>
     <link rel="stylesheet" href="/fonts.css?v=20261224">
     <link rel="stylesheet" href="/styles.css?v=20261224">
+    <link rel="stylesheet" href="/home.css?v=20261224">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -320,7 +321,7 @@
       },
       "speakable": {
         "@type": "SpeakableSpecification",
-        "cssSelector": ["h1", "h2", ".hero-sub", ".cred-detail", ".section-p"]
+        "cssSelector": ["h1", "h2", ".opening-sub", ".maker-note"]
       }
     }
     </script>
@@ -362,7 +363,7 @@
   
 </head>
 
-<body>
+<body class="home">
     <a href="#main" class="skip-to-content">Skip to main content</a>
     <div id="scroll-progress" aria-hidden="true"></div>
 
@@ -426,384 +427,279 @@
 
     <main id="main">
 
-    <!-- HERO -->
-    <section class="hero" id="hero">
-        <!-- Full-bleed image behind everything -->
-        <div class="hero-bg-panel">
-            <div class="hero-right-overlay"></div>
-            <picture>
-              <source srcset="/images/homepage-hero-showroom-768.webp 768w, /images/homepage-hero-showroom-1280.webp 1280w, /images/homepage-hero-showroom.webp 1920w" sizes="100vw" type="image/webp">
-              <img class="hero-bg-img" src="/images/homepage-hero-showroom-1280.webp"
-                alt="Scent Bazaar fragrance oil showroom, Souq Naif, Deira, Dubai"
-                fetchpriority="high" loading="eager" decoding="sync" width="1920" height="1072">
-            </picture>
-        </div>
-        <!-- Content floats over image -->
-        <div class="hero-overlay-content">
-            <div class="hero-content">
-                <p class="hero-location">Souq Naif, Deira, Dubai</p>
-                <h1>Dubai's <em>wholesale</em><br>perfume oil supplier</h1>
-                <p class="hero-sub">2,000+ concentrated perfume oils, perfumers alcohol, private label manufacturing, and global export — all from one address in the historic heart of Dubai's scent trade.</p>
-                <div class="actions">
-                    <a href="https://wa.me/971547727106?text=Hi%20Scent%20Bazaar%2C%20I%27m%20interested%20in%20a%20wholesale%20inquiry"
-                        class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                        Start an Inquiry
-                        <span class="btn-icon" aria-hidden="true"></span>
-                    </a>
-                    <a href="#visit-store" class="btn btn-light">Visit the Showroom</a>
-                </div>
+    <!-- OPENING -->
+    <section class="opening" id="hero">
+        <div class="opening-text">
+            <h1>Dubai’s wholesale perfume oil supplier</h1>
+            <p class="opening-sub">Choose from over 2,000 oils, starting at 100ml each. Come to our shop in Souq Naif, Deira, or order from anywhere on WhatsApp.</p>
+            <div class="opening-actions">
+                <a href="https://wa.me/971547727106?text=Hi%20Scent%20Bazaar%2C%20I%27m%20interested%20in%20a%20wholesale%20inquiry" class="btn btn-ink" target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>
+                <a href="#visit-store" class="plain-link">Visit the shop</a>
             </div>
         </div>
-        <!-- Proof strip pinned to bottom edge -->
-        <div class="hero-proof">
-            <div class="hero-proof-item">
-                <span class="hero-proof-num">2,000+</span>
-                <span class="hero-proof-label">Fragrance Oils</span>
-            </div>
-            <div class="hero-proof-item">
-                <span class="hero-proof-num">50+</span>
-                <span class="hero-proof-label">Countries Served</span>
-            </div>
-            <div class="hero-proof-item">
-                <span class="hero-proof-num">200+</span>
-                <span class="hero-proof-label">5-Star Reviews</span>
-            </div>
-            <div class="hero-proof-item">
-                <span class="hero-proof-num">100ml</span>
-                <span class="hero-proof-label">Min. Order Qty</span>
-            </div>
-        </div>
+        <picture class="opening-photo">
+            <source media="(max-width: 860px)" srcset="/images/home-oils-wide-780.webp 780w, /images/home-oils-wide-1370.webp 1370w" sizes="100vw" width="1370" height="880">
+            <img src="/images/home-oils-tall-1310.webp" srcset="/images/home-oils-tall-720.webp 720w, /images/home-oils-tall-1310.webp 1310w" sizes="50vw" width="1310" height="1450" fetchpriority="high" alt="Curved shelves of perfume testers, from clear to deep amber, in the Scent Bazaar shop in Deira">
+        </picture>
     </section>
 
-    <!-- MARQUEE -->
-    <div class="marquee-strip" aria-hidden="true">
-        <div class="marquee-track">
-            <span>Wholesale Perfume Oils</span>
-            <span class="marquee-dot">&middot;</span>
-            <span>Private Label Manufacturing</span>
-            <span class="marquee-dot">&middot;</span>
-            <span>Perfumers Alcohol</span>
-            <span class="marquee-dot">&middot;</span>
-            <span>Custom Blending</span>
-            <span class="marquee-dot">&middot;</span>
-            <span>Global Export</span>
-            <span class="marquee-dot">&middot;</span>
-            <span>French &amp; Arabic Accords</span>
-            <span class="marquee-dot">&middot;</span>
-            <span>Contract Filling</span>
-            <span class="marquee-dot">&middot;</span>
-            <span>Deira, Dubai</span>
-            <span class="marquee-dot">&middot;</span>
-        </div>
-    </div>
-
-    <!-- CREDIBILITY BAND -->
-    <div class="credibility-band" aria-label="About Scent Bazaar">
-        <div class="credibility-inner-v2">
-            <!-- Left: dominant anchor statement -->
-            <div class="cred-anchor">
-                <p class="cred-statement">Chemical engineering at the core</p>
-                <p class="cred-detail">Founded by Nawar Mohammed, a qualified chemical engineer specialising in fragrance chemistry and aroma compound formulation. Every product recommendation is backed by technical expertise, not guesswork.</p>
-            </div>
-            <!-- Right: two stacked facts -->
-            <div class="cred-facts-stack">
-                <div class="cred-fact">
-                    <p class="cred-statement">One source, complete infrastructure</p>
-                    <p class="cred-detail">Oils, alcohol, bottles, caps, spray pumps, and packaging all under one roof in Naif Souq. Private label from concept to finished product, 3 to 11 weeks.</p>
-                </div>
-                <div class="cred-fact">
-                    <p class="cred-statement">Export-ready documentation, every order</p>
-                    <p class="cred-detail">MSDS, COA, allergen declarations, and Dangerous Goods classification prepared as standard. Direct logistics experience across 50+ destination countries.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- SERVICES -->
-    <section class="section-bg" id="services">
+    <!-- HOW FAR 100ML GOES -->
+    <section class="mix" id="how-much-oil">
         <div class="container">
-            <div class="services-header-v2">
-                <div>
-                    <span class="tag">Complete Fragrance Supply</span>
-                    <h2>What Scent Bazaar Supplies</h2>
-                </div>
-                <div>
-                    <p>From raw concentrated oils to finished branded bottles: every component of a fragrance operation, wholesale from Deira.</p>
-                </div>
+            <div class="mix-intro">
+                <h2>See how far 100ml of oil goes</h2>
+                <p>100ml is the smallest order for each oil. Pick what you want to make.</p>
             </div>
-            <div class="services-grid" id="products">
-                <a href="/wholesale-perfume-oil-dubai" class="service-card">
-                    <img class="service-card-bg" src="/images/wholesale-perfume-oils-480.webp" srcset="/images/wholesale-perfume-oils-480.webp 480w, /images/wholesale-perfume-oils-800.webp 800w" sizes="(min-width: 1240px) 380px, (min-width: 901px) 31vw, (min-width: 601px) 47vw, 240px" width="800" height="1068" loading="lazy" decoding="async" alt="Wholesale perfume oil Dubai — concentrated fragrance oils at Scent Bazaar">
-                    <div class="service-card-content">
-                        <h3>Wholesale Perfume Oil</h3>
-                        <p>Premium concentrated perfume oils for retailers and distributors at competitive wholesale
-                            prices.</p>
-                        <span class="service-btn">View Details</span>
-                    </div>
-                </a>
-                <a href="/bulk-fragrance-oil-uae" class="service-card">
-                    <img class="service-card-bg" src="/images/bulk-fragrance-oils-480.webp" srcset="/images/bulk-fragrance-oils-480.webp 480w, /images/bulk-fragrance-oils-800.webp 800w" sizes="(min-width: 1240px) 380px, (min-width: 901px) 31vw, (min-width: 601px) 47vw, 240px" width="800" height="800" loading="lazy" decoding="async" alt="Bulk fragrance oils UAE — industrial fragrance supply Dubai">
-                    <div class="service-card-content">
-                        <h3>Bulk Fragrance Oils</h3>
-                        <p>High-quality fragrance oils for candle making, home fragrances and bulk industrial
-                            applications.</p>
-                        <span class="service-btn">View Details</span>
-                    </div>
-                </a>
-                <a href="/perfumers-alcohol-supplier-dubai" class="service-card">
-                    <img class="service-card-bg" src="/images/perfumers-alcohol-480.webp" srcset="/images/perfumers-alcohol-480.webp 480w, /images/perfumers-alcohol-800.webp 800w" sizes="(min-width: 1240px) 380px, (min-width: 901px) 31vw, (min-width: 601px) 47vw, 240px" width="800" height="800" loading="lazy" decoding="async" alt="Perfumers alcohol supplier Dubai — technical grade perfume alcohol">
-                    <div class="service-card-content">
-                        <h3>Perfumers Alcohol</h3>
-                        <p>Technical-grade perfumers alcohol and perfume bases for professional fragrance manufacturing.
-                        </p>
-                        <span class="service-btn">View Details</span>
-                    </div>
-                </a>
-                <a href="/private-label-perfume-dubai" class="service-card">
-                    <img class="service-card-bg" src="/images/private-label-perfume-480.webp" srcset="/images/private-label-perfume-480.webp 480w, /images/private-label-perfume-800.webp 800w" sizes="(min-width: 1240px) 380px, (min-width: 901px) 31vw, (min-width: 601px) 47vw, 240px" width="800" height="1073" loading="lazy" decoding="async" alt="Private label perfume Dubai — custom filling and branding service">
-                    <div class="service-card-content">
-                        <h3>Private Label Services</h3>
-                        <p>Launch your own perfume brand with our private label filling and branding services.</p>
-                        <span class="service-btn">View Details</span>
-                    </div>
-                </a>
-                <a href="/perfume-bottle-supplier-dubai" class="service-card">
-                    <img class="service-card-bg" src="/images/perfume-bottles-caps-480.webp" srcset="/images/perfume-bottles-caps-480.webp 480w, /images/perfume-bottles-caps-800.webp 800w" sizes="(min-width: 1240px) 380px, (min-width: 901px) 31vw, (min-width: 601px) 47vw, 240px" width="800" height="800" loading="lazy" decoding="async" alt="Perfume bottles and caps supplier Dubai — wholesale packaging">
-                    <div class="service-card-content">
-                        <h3>Perfume Bottles & Caps</h3>
-                        <p>Complete range of perfume packaging — bottles, caps, sprayers and decorative components.</p>
-                        <span class="service-btn">View Details</span>
-                    </div>
-                </a>
-                <a href="/bakhoor-supplier-dubai" class="service-card">
-                    <img class="service-card-bg" src="/images/69b4fd4aeba4872d273db425-480.webp" srcset="/images/69b4fd4aeba4872d273db425-480.webp 480w, /images/69b4fd4aeba4872d273db425-800.webp 800w" sizes="(min-width: 1240px) 380px, (min-width: 901px) 31vw, (min-width: 601px) 47vw, 240px" width="800" height="800" loading="lazy" decoding="async" alt="Premium bakhoor supplier Dubai — authentic Arabian bakhoor wholesale">
-                    <div class="service-card-content">
-                        <h3>Premium Bakhoor</h3>
-                        <p>Authentic Arabian bakhoor and dukhoon blends for retail and wholesale distribution.</p>
-                        <span class="service-btn">View Details</span>
-                    </div>
-                </a>
-                <a href="/perfume-base-supplier-uae" class="service-card">
-                    <img class="service-card-bg" src="/images/cosmetic-bases-480.webp" srcset="/images/cosmetic-bases-480.webp 480w, /images/cosmetic-bases-800.webp 800w" sizes="(min-width: 1240px) 380px, (min-width: 901px) 31vw, (min-width: 601px) 47vw, 240px" width="800" height="800" loading="lazy" decoding="async" alt="Cosmetic bases supplier UAE — lotion, shower gel and shampoo bases Dubai">
-                    <div class="service-card-content">
-                        <h3>Cosmetic Bases</h3>
-                        <p>Lotion, shower gel, shampoo and cosmetic bases ready for fragrance integration.</p>
-                        <span class="service-btn">View Details</span>
-                    </div>
-                </a>
-                <a href="/diffuser-base-supplier-dubai" class="service-card">
-                    <img class="service-card-bg" src="/images/69b4fd4aeba4872ab23db426-480.webp" srcset="/images/69b4fd4aeba4872ab23db426-480.webp 480w, /images/69b4fd4aeba4872ab23db426-800.webp 800w" sizes="(min-width: 1240px) 380px, (min-width: 901px) 31vw, (min-width: 601px) 47vw, 240px" width="800" height="800" loading="lazy" decoding="async" alt="Reed diffuser base supplier Dubai — wholesale diffuser oils UAE">
-                    <div class="service-card-content">
-                        <h3>Diffuser Bases</h3>
-                        <p>Premium diffuser bases and reed diffuser oils for home fragrance product lines.</p>
-                        <span class="service-btn">View Details</span>
-                    </div>
-                </a>
-                <a href="/custom-perfume-blending-dubai" class="service-card">
-                    <img class="service-card-bg" src="/images/custom-perfume-blending-480.webp" srcset="/images/custom-perfume-blending-480.webp 480w, /images/custom-perfume-blending-800.webp 800w" sizes="(min-width: 1240px) 380px, (min-width: 901px) 31vw, (min-width: 601px) 47vw, 240px" width="800" height="800" loading="lazy" decoding="async" alt="Custom perfume blending Dubai — bespoke fragrance creation service">
-                    <div class="service-card-content">
-                        <h3>Custom Blending</h3>
-                        <p>Bespoke fragrance creation and custom blending tailored to your brand identity.</p>
-                        <span class="service-btn">View Details</span>
-                    </div>
-                </a>
+            <form class="mix-tool">
+                <fieldset class="mix-shelf">
+                    <legend class="visually-hidden">What do you want to make?</legend>
+                    <label class="mix-choice">
+                        <input type="radio" name="mix" value="edt">
+                        <span class="mix-bottle mix-bottle-edt" aria-hidden="true"><span class="mix-oil"></span></span>
+                        <span class="mix-name">Eau de toilette</span>
+                    </label>
+                    <label class="mix-choice">
+                        <input type="radio" name="mix" value="edp" checked>
+                        <span class="mix-bottle mix-bottle-edp" aria-hidden="true"><span class="mix-oil"></span></span>
+                        <span class="mix-name">Eau de parfum</span>
+                    </label>
+                    <label class="mix-choice">
+                        <input type="radio" name="mix" value="extrait">
+                        <span class="mix-bottle mix-bottle-extrait" aria-hidden="true"><span class="mix-oil"></span></span>
+                        <span class="mix-name">Extrait de parfum</span>
+                    </label>
+                    <label class="mix-choice">
+                        <input type="radio" name="mix" value="candle">
+                        <span class="mix-bottle mix-bottle-candle" aria-hidden="true"><span class="mix-oil"></span></span>
+                        <span class="mix-name">Candle</span>
+                    </label>
+                    <label class="mix-choice">
+                        <input type="radio" name="mix" value="diffuser">
+                        <span class="mix-bottle mix-bottle-diffuser" aria-hidden="true"><span class="mix-oil"></span></span>
+                        <span class="mix-name">Reed diffuser</span>
+                    </label>
+                    <label class="mix-choice">
+                        <input type="radio" name="mix" value="body">
+                        <span class="mix-bottle mix-bottle-body" aria-hidden="true"><span class="mix-oil"></span></span>
+                        <span class="mix-name">Lotion or shower gel</span>
+                    </label>
+                </fieldset>
+                <div class="mix-result" aria-live="polite">
+                <div class="mix-panel mix-panel-edt">
+                    <h3>Eau de toilette: 5 to 15% oil</h3>
+                    <p>The rest is <a href="/perfumers-alcohol-supplier-dubai">perfumers alcohol</a>. Light and easy to wear in the heat. Lasts 3 to 6 hours on skin.</p>
+                    <p class="mix-yield">100ml of oil makes <strong>about 13 to 40 bottles of 50ml</strong>.</p>
+                </div>
+                <div class="mix-panel mix-panel-edp">
+                    <h3>Eau de parfum: 15 to 20% oil</h3>
+                    <p>The rest is <a href="/perfumers-alcohol-supplier-dubai">perfumers alcohol</a>. The usual strength for a retail perfume. Lasts 6 to 8 hours on skin.</p>
+                    <p class="mix-yield">100ml of oil makes <strong>about 10 to 13 bottles of 50ml</strong>.</p>
+                </div>
+                <div class="mix-panel mix-panel-extrait">
+                    <h3>Extrait de parfum: 25 to 40% oil</h3>
+                    <p>The rest is <a href="/perfumers-alcohol-supplier-dubai">perfumers alcohol</a>. The strongest spray. It can last 12 hours or more.</p>
+                    <p class="mix-yield">100ml of oil makes <strong>about 5 to 8 bottles of 50ml</strong>.</p>
+                </div>
+                <div class="mix-panel mix-panel-candle">
+                    <h3>Candle: 8 to 10% oil</h3>
+                    <p>The rest is <a href="/candle-fragrance-oil-supplier-dubai">wax</a>. For soy, paraffin and coconut wax. Ask for an oil made for candles.</p>
+                    <p class="mix-yield">100ml of oil makes <strong>about 10 to 12 test candles</strong>.</p>
+                </div>
+                <div class="mix-panel mix-panel-diffuser">
+                    <h3>Reed diffuser: 20 to 25% oil</h3>
+                    <p>The rest is <a href="/diffuser-base-supplier-dubai">diffuser base</a>. A 100ml diffuser usually lasts 4 to 6 weeks indoors.</p>
+                    <p class="mix-yield">100ml of oil makes <strong>about 4 to 5 bottles of 100ml</strong>.</p>
+                </div>
+                <div class="mix-panel mix-panel-body">
+                    <h3>Lotion or shower gel: 2 to 5% oil</h3>
+                    <p>The rest is <a href="/cosmetic-base-supplier-dubai">cosmetic base</a>. Our bases come unscented, so you only add the oil.</p>
+                    <p class="mix-yield">100ml of oil makes <strong>about 2 to 5 litres</strong>.</p>
+                </div>
+                </div>
+            </form>
+            <div class="mix-samples">
+                <p>Not sure about a scent yet? Try up to 12 oils as free samples before your first wholesale order.</p>
+                <a href="https://wa.me/971547727106?text=Hi%20Scent%20Bazaar%2C%20I%27d%20like%20to%20ask%20about%20free%20samples" class="btn btn-ink" target="_blank" rel="noopener noreferrer">Ask for samples</a>
             </div>
+            <p class="mix-note">Amounts are a guide, based on the usual oil strength for each product. Test a small batch first.</p>
         </div>
     </section>
 
     <!-- SCENT LIBRARY -->
-    <section class="section-dark" id="scent-library">
+    <section class="library section-dark" id="scent-library">
         <div class="container">
-            <div class="scent-grid">
-                <img class="split-photo" src="/images/wholesale-perfume-oils-480.webp" srcset="/images/wholesale-perfume-oils-480.webp 480w, /images/wholesale-perfume-oils-800.webp 800w" sizes="(min-width: 1240px) 560px, (min-width: 900px) 45vw, 92vw" width="800" height="1068" loading="lazy" decoding="async"
-                            alt="wholesale perfume oil supplier dubai - over 2000 fragrance options"
-                           >
+            <h2>2,000 oils, from rose taifi to dahn al oudh</h2>
+            <dl class="library-list">
                 <div>
-                    <span class="tag">Dubai’s Largest Scent Library</span>
-                    <h2>Which Fragrance Oils Can You Source From Scent Bazaar?</h2>
-                    <p>Scent Bazaar stocks over 2,000 concentrated fragrance oils available for <a href="/wholesale-perfume-oil-dubai">wholesale purchase</a> from its Souq Naif showroom in Deira, Dubai. The catalogue covers three main categories: French designer-inspired accords (high-fidelity alternatives to established luxury houses), authentic Arabic fragrances (oud, mukhallat, <a href="/bakhoor-supplier-dubai">bakhoor-grade oils</a>, and rose attars), and single-note aroma chemicals for in-house blending. All oils are supplied as undiluted concentrates — buyers dilute to their preferred strength using <a href="/perfumers-alcohol-supplier-dubai">perfumers alcohol</a> or a carrier oil. The standard wholesale minimum is 100ml per fragrance; free samples of up to 12 varieties are available before placing a wholesale order.</p>
-                    <ul class="check-list">
-                        <li><strong>Premium Concentrated Oils</strong> – 100% pure & long-lasting</li>
-                        <li><strong>Authentic Arabic Oud</strong> – Traditional & modern blends</li>
-                        <li><strong>Designer-Inspired</strong> – High-fidelity luxury alternatives</li>
-                        <li><strong>Flexible Quantities</strong> – Wholesale from 100ml to bulk tons</li>
-                        <li><strong>Ready-to-Ship</strong> – Global export infrastructure at Deira HQ</li>
-                    </ul>
-                    <a href="https://wa.me/971547727106?text=Hi%2C%20I%27d%20like%20to%20explore%20the%20scent%20catalogue"
-                        class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                        Explore the Library
-                        <span class="btn-icon" aria-hidden="true"></span>
-                    </a>
+                    <dt>Arabic</dt>
+                    <dd><span class="library-notes">Oud, mukhallat, attar, saffron, amber, musk</span>
+                    Traditional and modern blends, with <a href="/bakhoor-supplier-dubai">oils made for bakhoor</a> too.</dd>
                 </div>
-            </div>
+                <div>
+                    <dt>French</dt>
+                    <dd><span class="library-notes">Floral, fruity, woody, aquatic, gourmand</span>
+                    Oils inspired by well-known designer perfumes, for your own <a href="/wholesale-perfume-oil-dubai">wholesale range</a>.</dd>
+                </div>
+                <div>
+                    <dt>Single notes</dt>
+                    <dd><span class="library-notes">Aroma chemicals, musks, ambers, resins</span>
+                    For perfumers who build and fix their own formulas.</dd>
+                </div>
+            </dl>
+            <a href="https://wa.me/971547727106?text=Hi%2C%20I%27d%20like%20to%20explore%20the%20scent%20catalogue" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Ask for the catalogue</a>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="range" id="products">
+        <div class="container">
+            <h2>Everything a perfume needs, in one shop</h2>
+            <ul class="range-grid">
+                <li><a href="/wholesale-perfume-oil-dubai">
+                    <img src="/images/wholesale-perfume-oils-480.webp" srcset="/images/wholesale-perfume-oils-480.webp 480w, /images/wholesale-perfume-oils-800.webp 800w" sizes="(min-width: 1240px) 560px, (min-width: 760px) 47vw, 92vw" width="800" height="1068" loading="lazy" decoding="async" alt="Rows of tester bottles below shelves of perfume oil in the Scent Bazaar shop">
+                    <h3>Wholesale perfume oils</h3>
+                    <p>French and Arabic concentrates, undiluted, from 100ml.</p>
+                </a></li>
+                <li><a href="/perfumers-alcohol-supplier-dubai">
+                    <img src="/images/perfumers-alcohol-480.webp" srcset="/images/perfumers-alcohol-480.webp 480w, /images/perfumers-alcohol-800.webp 800w" sizes="(min-width: 1240px) 270px, (min-width: 760px) 22vw, 45vw" width="800" height="800" loading="lazy" decoding="async" alt="Amber bottles and glass beakers on a white lab bench">
+                    <h3>Perfumers alcohol</h3>
+                    <p>Technical grade, from 5 litres.</p>
+                </a></li>
+                <li><a href="/perfume-bottle-supplier-dubai">
+                    <img src="/images/perfume-bottles-caps-480.webp" srcset="/images/perfume-bottles-caps-480.webp 480w, /images/perfume-bottles-caps-800.webp 800w" sizes="(min-width: 1240px) 270px, (min-width: 760px) 22vw, 45vw" width="800" height="800" loading="lazy" decoding="async" alt="Clear glass perfume bottles in different shapes on a wooden shelf">
+                    <h3>Bottles and caps</h3>
+                    <p>Glass, sprays and Zamac caps, from 500 units.</p>
+                </a></li>
+                <li><a href="/bakhoor-supplier-dubai">
+                    <img src="/images/69b4fd4aeba4872d273db425-480.webp" srcset="/images/69b4fd4aeba4872d273db425-480.webp 480w, /images/69b4fd4aeba4872d273db425-800.webp 800w" sizes="(min-width: 1240px) 270px, (min-width: 760px) 22vw, 45vw" width="800" height="800" loading="lazy" decoding="async" alt="Bakhoor smoking in gold burners">
+                    <h3>Bakhoor</h3>
+                    <p>Arabian blends for shops and distributors.</p>
+                </a></li>
+                <li><a href="/bulk-fragrance-oil-uae">
+                    <img src="/images/bulk-fragrance-oils-480.webp" srcset="/images/bulk-fragrance-oils-480.webp 480w, /images/bulk-fragrance-oils-800.webp 800w" sizes="(min-width: 1240px) 270px, (min-width: 760px) 22vw, 45vw" width="800" height="800" loading="lazy" decoding="async" alt="Steel drums and large jars of fragrance oil in a warehouse">
+                    <h3>Bulk fragrance oils</h3>
+                    <p>Drums of 25kg and up for factories.</p>
+                </a></li>
+                <li><a href="/diffuser-base-supplier-dubai">
+                    <img src="/images/69b4fd4aeba4872ab23db426-480.webp" srcset="/images/69b4fd4aeba4872ab23db426-480.webp 480w, /images/69b4fd4aeba4872ab23db426-800.webp 800w" sizes="(min-width: 1240px) 270px, (min-width: 760px) 22vw, 45vw" width="800" height="800" loading="lazy" decoding="async" alt="Three reed diffusers on a wooden table">
+                    <h3>Diffuser bases</h3>
+                    <p>For reed diffusers and room scent.</p>
+                </a></li>
+                <li><a href="/cosmetic-base-supplier-dubai">
+                    <img src="/images/cosmetic-bases-480.webp" srcset="/images/cosmetic-bases-480.webp 480w, /images/cosmetic-bases-800.webp 800w" sizes="(min-width: 1240px) 270px, (min-width: 760px) 22vw, 45vw" width="800" height="800" loading="lazy" decoding="async" alt="Jars and bottles of cosmetic base on a steel lab table">
+                    <h3>Cosmetic bases</h3>
+                    <p>Lotion, shower gel and shampoo, unscented.</p>
+                </a></li>
+                <li><a href="/custom-perfume-blending-dubai">
+                    <img src="/images/custom-perfume-blending-480.webp" srcset="/images/custom-perfume-blending-480.webp 480w, /images/custom-perfume-blending-800.webp 800w" sizes="(min-width: 1240px) 270px, (min-width: 760px) 22vw, 45vw" width="800" height="800" loading="lazy" decoding="async" alt="A perfumer’s desk with sample bottles and a scale">
+                    <h3>Custom blending</h3>
+                    <p>A scent made only for your brand.</p>
+                </a></li>
+                <li><a href="/private-label-perfume-dubai">
+                    <img src="/images/private-label-perfume-480.webp" srcset="/images/private-label-perfume-480.webp 480w, /images/private-label-perfume-800.webp 800w" sizes="(min-width: 1240px) 270px, (min-width: 760px) 22vw, 45vw" width="800" height="1073" loading="lazy" decoding="async" alt="A tray of filled perfume bottles in front of oil shelves">
+                    <h3>Private label</h3>
+                    <p>We fill, crimp and label it for you.</p>
+                </a></li>
+            </ul>
+            <p class="range-more">We also stock <a href="/perfume-caps-spray-pumps">caps and spray pumps</a>, <a href="/candle-fragrance-oil-supplier-dubai">candle fragrance oils</a> and <a href="/perfume-base-supplier-uae">perfume bases</a>.</p>
         </div>
     </section>
 
     <!-- PRIVATE LABEL -->
-    <section class="section-soft" id="private-label">
-        <div class="container">
-            <div class="pl-grid">
-                <div>
-                    <span class="tag">Launch Your Brand</span>
-                    <h2>How Does Private Label Perfume Filling Work in Dubai?</h2>
-                    <p>Scent Bazaar's <a href="/private-label-perfume-dubai">private label service</a> covers the complete perfume manufacturing process for brands launching or scaling in the UAE and internationally. The process begins with fragrance selection from 2,000+ in-stock oils or bespoke formula development with an in-house perfumer. Once agreed, the oil is blended with technical-grade perfumers alcohol to the required concentration (Extrait, EDP, or EDT), filled, and crimped into glass bottles. The business supplies its own glass flacons, Zamac caps, <a href="/perfume-caps-spray-pumps">spray pumps</a>, and magnetic closures — consolidating the full supply chain under one roof. Standard turnaround from formula sign-off to finished product is 3–11 weeks. MSDS, COA, and allergen declarations are included with every shipment.</p>
-                    <ul class="pl-list">
-                        <li><span class="pl-num">01</span><span><strong>Custom Formulation</strong> — Tailored to your brand identity, developed by an in-house perfumer</span></li>
-                        <li><span class="pl-num">02</span><span><strong>Precision Filling</strong> — Automated filling and crimping to consistent specification</span></li>
-                        <li><span class="pl-num">03</span><span><strong>Premium Packaging</strong> — Glass flacons, Zamac caps, spray pumps, all in-house</span></li>
-                        <li><span class="pl-num">04</span><span><strong>Live Perfume Bars</strong> — Weddings and corporate events, on-site blending experiences</span></li>
-                        <li><span class="pl-num">05</span><span><strong>Scalable Production</strong> — From 500-unit niche runs to industrial-scale batch orders</span></li>
-                    </ul>
-                    <a href="https://wa.me/971547727106?text=Hi%2C%20I%27m%20interested%20in%20private%20label%20perfume%20filling"
-                        class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                        Start Your Private Label Project
-                        <span class="btn-icon" aria-hidden="true"></span>
-                    </a>
-                </div>
-                <img class="split-photo"
-                        src="/images/private-label-perfume-480.webp" srcset="/images/private-label-perfume-480.webp 480w, /images/private-label-perfume-800.webp 800w" sizes="(min-width: 1240px) 560px, (min-width: 900px) 45vw, 92vw" width="800" height="1073" loading="lazy" decoding="async"
-                        alt="private label perfume filling dubai and custom blending service at Scent Bazaar"
-                       >
+    <section class="label" id="services">
+        <img class="label-photo" src="/images/home-filling-1000.webp" srcset="/images/home-filling-560.webp 560w, /images/home-filling-1000.webp 1000w" sizes="(min-width: 861px) 46vw, 100vw" width="1000" height="1119" loading="lazy" decoding="async" alt="A tray of freshly filled perfume bottles beside the shop’s oil shelves">
+        <div class="label-text" id="private-label">
+            <h2>Private label perfume, made in Dubai under your name</h2>
+            <p>You choose the scent and the bottle. We blend, fill, crimp and label it, and the glass, caps and pumps all come from us.</p>
+            <dl class="label-times">
+                <div><dt>3 to 5 weeks</dt><dd>With an oil we already stock</dd></div>
+                <div><dt>7 to 11 weeks</dt><dd>With a new scent developed for you</dd></div>
+            </dl>
+            <div class="label-actions">
+                <a href="https://wa.me/971547727106?text=Hi%2C%20I%27m%20interested%20in%20private%20label%20perfume%20filling" class="btn btn-ink" target="_blank" rel="noopener noreferrer">Ask about private label</a>
+                <a href="/private-label-perfume-dubai" class="plain-link">How private label works</a>
             </div>
+            <p class="label-extra">We also do <a href="/perfume-filling-service-dubai">filling and crimping only</a>, and live perfume bars for weddings and company events.</p>
         </div>
     </section>
 
     <!-- RAW MATERIALS -->
-    <section class="section-dark" id="raw-materials">
-        <div class="container">
-            <div class="raw-grid">
-                <img class="split-photo"
-                        src="/images/raw-materials-perfumers-alcohol-480.webp" srcset="/images/raw-materials-perfumers-alcohol-480.webp 480w, /images/raw-materials-perfumers-alcohol-800.webp 800w" sizes="(min-width: 1240px) 560px, (min-width: 900px) 45vw, 92vw" width="800" height="800" loading="lazy" decoding="async"
-                        alt="perfumers alcohol supplier uae and fragrance raw materials in Dubai" 
-                       >
-                <div>
-                    <span class="tag">Technical Grade Supply</span>
-                    <h2>Where Can You Buy Perfumers Alcohol and Aroma Chemicals in Dubai?</h2>
-                    <p>Scent Bazaar is a specialized supplier of technical-grade materials for fragrance manufacturers. We provide the essential building blocks for perfumes, <a href="/diffuser-base-supplier-dubai">diffusers</a>, and <a href="/cosmetic-base-supplier-dubai">cosmetic lines</a>, ensuring consistent performance and chemical stability for your formulations.</p>
-                    <ul class="pl-list">
-                        <li><span class="pl-num">01</span><span><strong>Perfumers Alcohol</strong> — Technical grade, denatured, high-purity solvent with COA</span></li>
-                        <li><span class="pl-num">02</span><span><strong>Advanced Fixatives</strong> — Musk, ambers, and resins for long-lasting scent retention</span></li>
-                        <li><span class="pl-num">03</span><span><strong>Technical Bases</strong> — For lotions, shower gels, shampoos, and reed diffusers</span></li>
-                        <li><span class="pl-num">04</span><span><strong>Aroma Chemicals</strong> — Single-note isolates and aroma compounds for in-house blending</span></li>
-                        <li><span class="pl-num">05</span><span><strong>Bulk Drum Supply</strong> — Consistent technical quality, 25kg to 1,000 kg+</span></li>
-                    </ul>
-                    <a href="https://wa.me/971547727106?text=Hi%2C%20I%27m%20interested%20in%20bulk%20raw%20materials%20and%20technical%20bases"
-                        class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                        Inquire for Bulk Supply
-                        <span class="btn-icon" aria-hidden="true"></span>
-                    </a>
-                </div>
+    <section class="raw" id="raw-materials">
+        <div class="container raw-inner">
+            <div>
+                <h2>Perfumers alcohol and raw materials</h2>
+                <p>Every order comes with a safety sheet and a certificate of analysis, from 100ml of oil to a full drum.</p>
+                <a href="https://wa.me/971547727106?text=Hi%2C%20I%27m%20interested%20in%20bulk%20raw%20materials%20and%20technical%20bases" class="btn btn-ink" target="_blank" rel="noopener noreferrer">Ask for a bulk price</a>
             </div>
+            <table class="raw-table">
+                <caption class="visually-hidden">Raw materials and the smallest amount we sell</caption>
+                <thead><tr><th scope="col">Material</th><th scope="col">Smallest order</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row"><a href="/wholesale-perfume-oil-dubai">Perfume oil</a></th><td>100ml</td></tr>
+                    <tr><th scope="row"><a href="/perfumers-alcohol-supplier-dubai">Perfumers alcohol</a></th><td>5 litres</td></tr>
+                    <tr><th scope="row"><a href="/cosmetic-base-supplier-dubai">Cosmetic base</a></th><td>5 litres</td></tr>
+                    <tr><th scope="row"><a href="/perfume-bottle-supplier-dubai">Glass bottles</a></th><td>500 units</td></tr>
+                    <tr><th scope="row"><a href="/perfume-caps-spray-pumps">Caps and spray pumps</a></th><td>500 units</td></tr>
+                    <tr><th scope="row"><a href="/bulk-fragrance-oil-uae">Oil by the drum</a></th><td>25kg</td></tr>
+                </tbody>
+            </table>
         </div>
     </section>
 
-    <!-- VISIT STORE -->
-    <section class="section-soft" id="visit-store">
+    <!-- EXPORT -->
+    <section class="export" id="export">
         <div class="container">
-            <div class="store-intro">
-                <span class="tag">Our Flagship Location</span>
-                <h2>Visit Scent Bazaar in the Heart of Dubai</h2>
-                <p>Located in Naif Souq, Deira — the center of Dubai’s historic perfume trade, Scent Bazaar is a premier
-                    destination for both retail customers and wholesale buyers seeking high-quality fragrance supplies.
-                    Visit us to explore our extensive scent library, premium oils, raw materials, and packaging
-                    solutions, and speak with our team about sourcing or creating your own fragrance brand.</p>
+            <h2>We ship to over 50 countries, with the papers customs asks for</h2>
+            <dl class="export-list">
+                <div><dt>MSDS</dt><dd>The safety sheet for handling and transport</dd></div>
+                <div><dt>COA</dt><dd>The certificate of analysis for your batch</dd></div>
+                <div><dt>Allergens</dt><dd>The declaration many markets need for finished cosmetics</dd></div>
+                <div><dt>Dangerous goods</dt><dd>The air and sea freight papers for flammable liquids</dd></div>
+            </dl>
+            <a href="/fragrance-oil-supplier-dubai" class="plain-link">More about export orders</a>
+        </div>
+    </section>
+
+    <!-- FOUNDER -->
+    <section class="maker" id="founder">
+        <div class="container">
+            <h2>Started by a chemical engineer who got tired of bad sourcing</h2>
+            <p class="maker-note">Nawar Mohammed founded Scent Bazaar and leads the custom blending. He trained as a chemical engineer, so ask us how an oil will behave in alcohol, wax or lotion before you buy it. <a href="/about-us">Read his story</a></p>
+        </div>
+    </section>
+
+    <!-- VISIT -->
+    <section class="visit section-dark" id="visit-store">
+        <img class="visit-photo" src="/images/home-shop-1790.webp" srcset="/images/home-shop-800.webp 800w, /images/home-shop-1790.webp 1790w" sizes="100vw" width="1790" height="900" loading="lazy" decoding="async" alt="Inside the Scent Bazaar shop: tester shelves under the orange sign and oils along the right wall">
+        <div class="container visit-inner">
+            <div>
+                <h2>Come and smell them in Souq Naif</h2>
+                <p class="visit-address">Shop No. 47, Souq Naif, 47 St,<br>Naif, Deira, Dubai</p>
+                <p>Baniyas Square metro station is a 5 to 10 minute walk away. We have over 200 five-star reviews on Google.</p>
+                <table class="visit-hours">
+                    <caption class="visually-hidden">Opening hours</caption>
+                    <tbody>
+                        <tr><th scope="row">Saturday to Thursday</th><td>8:30am to midnight</td></tr>
+                        <tr><th scope="row">Friday</th><td>8:30am to 12pm,<br>then 2pm to midnight</td></tr>
+                    </tbody>
+                </table>
+                <div class="visit-actions">
+                    <a href="https://maps.app.goo.gl/emgwseVFB3m66nuW8" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Get directions</a>
+                    <a href="tel:+971547727106" class="plain-link">+971 54 772 7106</a>
+                </div>
             </div>
-            <div class="store-grid">
-                <div>
-                    <div class="store-map">
-                        <iframe title="Scent Bazaar Location on Google Maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.979334767444!2d55.304919!3d25.271280599999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f436335ba6671%3A0x34f8392664b05731!2sScent%20Bazaar%20%7C%20Your%20Scent%20Supply%20HQ.!5e0!3m2!1sen!2sae!4v1777080009004!5m2!1sen!2sae" width="100%" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                    </div>
-                </div>
-                <div>
-                    <div>
-                        <div class="highlight">
-                            <span class="highlight-icon">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
-                                </svg>
-                            </span>
-                            <div class="highlight-info">
-                                <strong>5-Star Heritage</strong>
-                                <span>200+ 5-Star Google Reviews</span>
-                            </div>
-                        </div>
-                        <div class="highlight">
-                            <span class="highlight-icon">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
-                                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
-                                </svg>
-                            </span>
-                            <div class="highlight-info">
-                                <strong>Retail & B2B</strong>
-                                <span>Bespoke & Industrial Scale</span>
-                            </div>
-                        </div>
-                        <div class="highlight">
-                            <span class="highlight-icon">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                    <circle cx="12" cy="12" r="10" />
-                                    <path d="M2 12h20" />
-                                    <path
-                                        d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-                                </svg>
-                            </span>
-                            <div class="highlight-info">
-                                <strong>Global Export HQ</strong>
-                                <span>Serving 50+ Countries</span>
-                            </div>
-                        </div>
-                        <div class="highlight">
-                            <span class="highlight-icon">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
-                                </svg>
-                            </span>
-                            <div class="highlight-info">
-                                <strong>2,000+ Scents</strong>
-                                <span>An Infinite Olfactory Library</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="store-contact">
-                        <div>
-                            <h3>Store Details</h3>
-                            <p><strong>Address:</strong> Shop No. 47, Souq Naif, 47 St, Naif, Deira, Dubai</p>
-                            <p><strong>Timing:</strong> Sat-Thu 8:30am-12am | Fri: 8:30am-12pm, 2pm-12am (WhatsApp available 24/7)</p>
-                            <p><strong>Phone:</strong> <a href="tel:+971547727106">+971 54 772 7106</a></p>
-                        </div>
-                    </div>
-                    <div class="store-btns">
-                        <a href="https://maps.app.goo.gl/emgwseVFB3m66nuW8" class="btn btn-primary" target="_blank"
-                            rel="noopener noreferrer">Get Directions <span class="btn-icon" aria-hidden="true"></span></a>
-                        <a href="https://wa.me/971547727106?text=Hi%20Scent%20Bazaar" class="btn btn-outline"
-                            target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
-                    </div>
-                </div>
+            <div class="visit-map">
+                <iframe title="Scent Bazaar Location on Google Maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.979334767444!2d55.304919!3d25.271280599999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f436335ba6671%3A0x34f8392664b05731!2sScent%20Bazaar%20%7C%20Your%20Scent%20Supply%20HQ.!5e0!3m2!1sen!2sae!4v1777080009004!5m2!1sen!2sae" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
         </div>
     </section>
 
     <!-- FAQ -->
-    <section class="section-bg" id="faq">
+    <section class="questions" id="faq">
         <div class="container">
-            <div class="faq-header">
-                <div>
-                    <span class="tag">Common Questions</span>
-                    <h2>Frequently Asked Questions</h2>
-                    <p>Everything a wholesale buyer or brand founder needs to know before placing an order or visiting our Deira showroom.</p>
-                </div>
-                <div>
-                    <a href="https://wa.me/971547727106?text=Hi%20Scent%20Bazaar%2C%20I%20have%20a%20question" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                        Ask Us Directly
-                        <span class="btn-icon" aria-hidden="true"></span>
-                    </a>
-                </div>
+            <div class="questions-head">
+                <h2>Questions buyers ask us</h2>
+                <a href="https://wa.me/971547727106?text=Hi%20Scent%20Bazaar%2C%20I%20have%20a%20question" class="plain-link" target="_blank" rel="noopener noreferrer">Ask your own on WhatsApp</a>
             </div>
             <div class="faq-grid">
                 <div class="faq-card">
