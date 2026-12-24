@@ -228,7 +228,7 @@ section { padding-block: var(--section); }
   font-size: var(--fs-label); font-weight: 600;
 }
 .announce-track, .marquee-track {
-  display: flex; flex: none; align-items: center; gap: 32px;
+  display: flex; flex: none; align-items: center; justify-content: space-between; gap: 32px;
   min-width: 100%; padding-right: 32px;
   white-space: nowrap;
   animation: ticker 48s linear infinite;
