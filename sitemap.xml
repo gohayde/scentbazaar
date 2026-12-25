@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://scentbazaar.co/contact</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -116,6 +116,7 @@
   </url>
   <url>
     <loc>https://scentbazaar.co/blog/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -127,13 +128,13 @@
   </url>
   <url>
     <loc>https://scentbazaar.co/privacy-policy</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.1</priority>
   </url>
   <url>
     <loc>https://scentbazaar.co/terms-of-service</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.1</priority>
   </url>
